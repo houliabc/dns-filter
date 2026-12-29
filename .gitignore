@@ -1,0 +1,12 @@
+# 不上传 AdGuard Home 二进制、配置、日志与查询数据
+AdGuardHome/
+*.exe
+*.log
+*.json
+*.db
+*.yaml
+*.yml
+!AdGuardHome.template.yaml
+*.bak
+*.bak-*
+!README.md
